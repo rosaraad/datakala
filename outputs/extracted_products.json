@@ -1,0 +1,371 @@
+{
+    "model": "gemini-3.5-flash-lite",
+    "total_comments": 30,
+    "results": [
+        {
+            "comment_id": 1,
+            "extracted_info": {
+                "product_name": "Samsung Galaxy A55",
+                "category": "گوشی موبایل",
+                "specifications": [
+                    "رم ۸ گیگابایت",
+                    "حافظه ۲۵۶ گیگابایت",
+                    "صفحه نمایش Super AMOLED",
+                    "دوربین اصلی ۵۰ مگاپیکسل"
+                ],
+                "price": 22000000
+            }
+        },
+        {
+            "comment_id": 2,
+            "extracted_info": {
+                "product_name": "Xiaomi Redmi Note 13 Pro",
+                "category": "گوشی موبایل",
+                "specifications": [
+                    "دوربین ۲۰۰ مگاپیکسلی",
+                    "باتری ۵۱۰۰ میلی‌آمپری"
+                ],
+                "price": 18000000
+            }
+        },
+        {
+            "comment_id": 3,
+            "extracted_info": {
+                "product_name": null,
+                "category": "گوشی موبایل",
+                "specifications": [
+                    "حافظه 128 گیگابایت",
+                    "رنگ مشکی",
+                    "دوربین خوب"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 4,
+            "extracted_info": null
+        },
+        {
+            "comment_id": 5,
+            "extracted_info": {
+                "product_name": null,
+                "category": "تبلت",
+                "specifications": [
+                    "صفحه ۱۰.۵ اینچی",
+                    "حافظه ۱۲۸ گیگ"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 6,
+            "extracted_info": null
+        },
+        {
+            "comment_id": 7,
+            "extracted_info": {
+                "product_name": "Nike Air Force 1",
+                "category": "پوشاک",
+                "specifications": [
+                    "سفید رنگ",
+                    "خیلی راحت",
+                    "سایز ۳۸"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 8,
+            "extracted_info": {
+                "product_name": null,
+                "category": "پوشاک",
+                "specifications": [
+                    "مشکی",
+                    "جنس پنبه‌ای",
+                    "سایز لارج",
+                    "گرم",
+                    "راحت"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 9,
+            "extracted_info": {
+                "product_name": null,
+                "category": "پوشاک",
+                "specifications": [
+                    "شلوار جین آبی",
+                    "جنس ضخیم",
+                    "سایز 40"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 10,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم خانگی",
+                "specifications": [
+                    "ماگ سرامیکی",
+                    "رنگ آبی",
+                    "دسته بزرگ"
+                ],
+                "price": 300000
+            }
+        },
+        {
+            "comment_id": 11,
+            "extracted_info": {
+                "product_name": "Tefal Jamie Oliver",
+                "category": "لوازم خانگی",
+                "specifications": [
+                    "جنس آلومینیوم",
+                    "روکش نچسب",
+                    "قطر ۲۸ سانتی‌متر"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 12,
+            "extracted_info": {
+                "product_name": "Bosch BGL8PRO5",
+                "category": "لوازم خانگی",
+                "specifications": [
+                    "قدرت موتور ۱۸۰۰ وات",
+                    "کیسه‌دار",
+                    "جمع‌آوری خوب گرد و خاک"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 13,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم خانگی",
+                "specifications": [
+                    "چراغ مطالعه LED",
+                    "نور قابل تنظیم",
+                    "پایه فلزی",
+                    "شارژ با USB"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 14,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم خانگی",
+                "specifications": [
+                    "جنس چوبی",
+                    "قطر ۳۰ سانتی‌متر",
+                    "رنگ قهوه‌ای"
+                ],
+                "price": 500000
+            }
+        },
+        {
+            "comment_id": 15,
+            "extracted_info": {
+                "product_name": "Neutrogena Hydro Boost",
+                "category": "لوازم آرایشی و بهداشتی",
+                "specifications": [
+                    "مناسب برای پوست خشک",
+                    "حجم ۵۰ میلی‌لیتر"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 16,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم آرایشی و بهداشتی",
+                "specifications": [
+                    "بی‌رنگ",
+                    "SPF50",
+                    "مخصوص پوست چرب",
+                    "حجم ۴۰ میل"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 17,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم آرایشی و بهداشتی",
+                "specifications": [
+                    "رژ لب مایع",
+                    "شماره ۱۲",
+                    "رنگ صورتی",
+                    "موندگاریش بد نیست",
+                    "بافت مات دارد"
+                ],
+                "price": 250000
+            }
+        },
+        {
+            "comment_id": 18,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم آرایشی و بهداشتی",
+                "specifications": [
+                    "ضدشوره",
+                    "حجم ۲۰۰ میلی‌لیتر"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 19,
+            "extracted_info": {
+                "product_name": "مینو ساقه طلایی",
+                "category": "مواد غذایی",
+                "specifications": [
+                    "بسته ۲۰۰ گرمی",
+                    "طعم ساده"
+                ],
+                "price": 45000
+            }
+        },
+        {
+            "comment_id": 20,
+            "extracted_info": {
+                "product_name": null,
+                "category": "مواد غذایی",
+                "specifications": [
+                    "شیشه ۱۰۰ گرمی",
+                    "عطر خوب"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 21,
+            "extracted_info": {
+                "product_name": null,
+                "category": "مواد غذایی",
+                "specifications": [
+                    "روغن زیتون فرابکر",
+                    "بطری یک لیتری"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 22,
+            "extracted_info": {
+                "product_name": "Royal Canin Mini Adult",
+                "category": "مواد غذایی",
+                "specifications": [
+                    "بسته دو کیلویی",
+                    "پروتئین ۲۷ درصد"
+                ],
+                "price": 2400000
+            }
+        },
+        {
+            "comment_id": 23,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم خانگی",
+                "specifications": [
+                    "بدون عطر",
+                    "بسته ۱۰ کیلویی",
+                    "گرد و خاک زیادی نداره"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 24,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم جانبی حیوانات خانگی",
+                "specifications": [
+                    "جنس چرمی",
+                    "رنگ قهوه‌ای",
+                    "قابل تنظیم",
+                    "مناسب برای سگ متوسط"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 25,
+            "extracted_info": {
+                "product_name": null,
+                "category": "کتاب",
+                "specifications": [
+                    "ترجمه فارسی",
+                    "جلد شومیز",
+                    "تعدد صفحات ۵۱۲"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 26,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم التحریر",
+                "specifications": [
+                    "۱۰۰ برگ",
+                    "سیمی",
+                    "جلد طرح گل",
+                    "کاغذهای خط‌دار"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 27,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم ورزشی",
+                "specifications": [
+                    "جنس TPE",
+                    "ضخامت ۶ میلی‌متر",
+                    "ضدلغزش",
+                    "رنگ بنفش"
+                ],
+                "price": null
+            }
+        },
+        {
+            "comment_id": 28,
+            "extracted_info": null
+        },
+        {
+            "comment_id": 29,
+            "extracted_info": {
+                "product_name": "JBL Tune 510BT",
+                "category": "لوازم جانبی الکترونیکی",
+                "specifications": [
+                    "بلوتوثی",
+                    "شارژدهی باتری تا 40 ساعت",
+                    "سبک و راحت"
+                ],
+                "price": 2000000
+            }
+        },
+        {
+            "comment_id": 30,
+            "extracted_info": {
+                "product_name": null,
+                "category": "لوازم جانبی الکترونیکی",
+                "specifications": [
+                    "ظرفیت ۶۴ گیگابایت",
+                    "رابط USB 3.0",
+                    "خیلی کوچک"
+                ],
+                "price": null
+            }
+        }
+    ]
+}

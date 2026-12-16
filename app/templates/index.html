@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>استخراج اطلاعات محصول</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+        
+            <div class="header-content">
+                <h1>استخراج هوشمند اطلاعات محصول</h1>
+                <p>
+                    متن توضیحات محصول را وارد کنید و اطلاعات ساختاریافته آن را
+                     دریافت کنید.
+                </p>
+            </div>
+        </header>
+
+        <section class="input-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>اطلاعات ورودی</h2>
+                    <p>اطلاعات موردنیاز را وارد کنید.</p>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="apiKey">Gemini API Key</label>
+
+                <div class="api-input-wrapper">
+                    <button type="button" id="toggleApiKey" class="toggle-password" onclick="toggleApiKeyVisibility()">
+                        نمایش
+                    </button>
+                    <input type="password" id="apiKey" placeholder="کلید API خود را وارد کنید" autocomplete="off"
+                        spellcheck="false">
+                </div>
+
+                <span class="helper-text">
+                    کلید API فقط برای ارسال درخواست فعلی استفاده می‌شود.
+                </span>
+            </div>
+
+            <div class="form-group">
+                <label for="comment">توضیحات محصول</label>
+
+                <textarea id="comment"
+                    placeholder="مثلاً گوشی سامسونگ Galaxy A55 رو گرفتم، رمش ۸ و حافظه‌اش ۲۵۶ گیگه..."></textarea>
+
+                <span class="helper-text">
+                    توضیحات محصول را به زبان طبیعی وارد کنید.
+                </span>
+            </div>
+
+            <button id="extractBtn" class="primary-button" onclick="extractProduct()">
+                <span>استخراج اطلاعات</span>
+            </button>
+
+            <p id="status" class="status"></p>
+
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+
+            <div class="section-heading">
+                <div>
+                    <h2>نتیجه استخراج</h2>
+                    <p>اطلاعات شناسایی‌شده از متن شما</p>
+                </div>
+            </div>
+
+            <div class="result-grid">
+
+                <div class="result-card">
+                    <span class="result-label">نام محصول</span>
+                    <p id="productName">-</p>
+                </div>
+
+                <div class="result-card">
+                    <span class="result-label">دسته‌بندی</span>
+                    <p id="category">-</p>
+                </div>
+
+                <div class="result-card">
+                    <span class="result-label">مشخصات محصول</span>
+                    <ul id="specifications"></ul>
+                </div>
+
+                <div class="result-card">
+                    <span class="result-label">قیمت</span>
+                    <p id="price">-</p>
+                </div>
+
+            </div>
+
+            <button id="downloadBtn" class="download-button" onclick="downloadJSON()">
+                <span>دریافت فایل JSON</span>
+            </button>
+
+        </section>
+
+
+        <footer class="footer">
+            <div class="footer-copy">
+                <span>تمامی حقوق برای </span>
+                <a href="https://github.com/rosaraad" target="_blank" rel="noopener noreferrer">رزا راد</a>
+                <span> محفوظ است. © ۲۰۲۶</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://github.com/rosaraad" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/rosa-raad/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
