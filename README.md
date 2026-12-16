@@ -29,6 +29,30 @@ Beyond information extraction, the project includes an evaluation pipeline based
 - JSON
 - HTML, CSS, JavaScript
 
+## 📁 Project Structure
+
+```text
+product-information-extraction/
+├── app/
+│   ├── main.py
+│   ├── product.py
+│   ├── services/
+│   │   ├── export.py
+│   │   ├── generation.py
+│   │   └── preprocessing.py
+│   ├── static/
+│   └── templates/
+├── data/
+│   └── product_comments.json
+├── notebooks/
+│   └── product_extraction.ipynb
+├── outputs/
+│   ├── evaluation_report.json
+│   └── extracted_products.json
+├── README.md
+└── requirements.txt
+```
+
 ## 🔄 Extraction Workflow
 
 The extraction pipeline transforms raw customer reviews into structured product information.
@@ -136,30 +160,6 @@ http://127.0.0.1:8000
 ```
 
 A Google Gemini API key is required to perform extraction.
-
-## 📁 Project Structure
-
-```text
-product-information-extraction/
-├── app/
-│   ├── main.py
-│   ├── product.py
-│   ├── services/
-│   │   ├── export.py
-│   │   ├── generation.py
-│   │   └── preprocessing.py
-│   ├── static/
-│   └── templates/
-├── data/
-│   └── product_comments.json
-├── notebooks/
-│   └── product_extraction.ipynb
-├── outputs/
-│   ├── evaluation_report.json
-│   └── extracted_products.json
-├── README.md
-└── requirements.txt
-```
 
 ## 👩‍💻 Author
 
