@@ -4,7 +4,7 @@ Product Information Extraction is an AI-powered application designed to transfor
 
 The system identifies key product information, including product names, categories, specifications, and prices, and converts them into structured JSON output.
 
-Beyond information extraction, the project includes an evaluation pipeline based on **LLM-as-a-Judge**, where a language model compares predicted results against manually prepared ground-truth data. Evaluation metrics are then calculated independently using Python.
+Beyond information extraction, the project includes an evaluation pipeline based on **LLM-as-a-Judge**, where a language model compares predicted results against manually prepared ground-truth data. Evaluation metrics are calculated independently using Python.
 
 ## 🌐 Live Demo
 
@@ -19,6 +19,8 @@ Beyond information extraction, the project includes an evaluation pipeline based
 - Convert extracted information into structured JSON using Pydantic.
 - Handle incomplete or ambiguous information without guessing.
 - Evaluate extraction quality using an LLM-as-a-Judge approach.
+- Calculate evaluation metrics independently using Python.
+- Automated tests for core application components and API endpoints.
 
 ## 🛠️ Built With
 
@@ -28,6 +30,7 @@ Beyond information extraction, the project includes an evaluation pipeline based
 - Pydantic
 - JSON
 - HTML, CSS, JavaScript
+- Pytest
 
 ## 📁 Project Structure
 
@@ -49,6 +52,12 @@ product-information-extraction/
 ├── outputs/
 │   ├── evaluation_report.json
 │   └── extracted_products.json
+├── tests/
+│   ├── test_preprocessing.py
+│   ├── test_product.py
+│   ├── test_export.py
+│   ├── test_generation.py
+│   └── test_main.py
 ├── README.md
 └── requirements.txt
 ```
@@ -75,28 +84,27 @@ JSON Output
 
 Each review is processed to extract four main fields:
 
-| Field | Description |
-|---|---|
-| `product_name` | Complete product name, including brand and model |
-| `category` | Product category |
-| `specifications` | Explicitly mentioned product features |
-| `price` | Extracted numeric price |
+| Field            | Description                                      |
+| ---------------- | ------------------------------------------------ |
+| `product_name`   | Complete product name, including brand and model |
+| `category`       | Product category                                 |
+| `specifications` | Explicitly mentioned product features            |
+| `price`          | Extracted numeric price or price range           |
 
 The extraction process follows predefined instructions to avoid generating unsupported information and to handle missing values appropriately.
 
 ## 📊 Model Evaluation
 
-The extraction pipeline is evaluated against manually prepared **ground-truth data** using an **LLM-as-a-Judge** approach.
+The extraction pipeline was evaluated on **30 manually annotated samples** using an **LLM-as-a-Judge** approach.
 
-Instead of relying on exact string matching, Google Gemini acts as an evaluator and compares the actual and predicted information semantically.
+Instead of relying solely on exact string matching, Google Gemini acts as an evaluator and compares the ground-truth and predicted information semantically.
 
 The judge evaluates:
 
 - **Product Name:** Checks whether the extracted brand and model are correct.
 - **Category:** Checks the correctness of the predicted product category.
 - **Price:** Compares numerical price values.
-- **Specifications:** Matches actual and predicted specifications individually using their indices, accounting for semantic equivalence.
-
+- **Specifications:** Matches actual and predicted specifications individually, accounting for semantic equivalence.
 
 ### Evaluation Process
 
@@ -105,19 +113,76 @@ Ground Truth + Model Predictions
               ↓
        LLM-as-a-Judge
               ↓
-    Semantic Comparison
+      Semantic Comparison
               ↓
-       Judge Results
+         Judge Results
               ↓
-      Python Evaluation
+       Python Evaluation
               ↓
-   Precision / Recall / F1
+    Precision / Recall / F1
               ↓
        Evaluation Report
 ```
 
+### Evaluation Results
+
+\<details> \<summary>\<strong>Model: gemini-3.5-flash-lite | 30 Samples\</strong>\</summary>
+
+| Metric                   |  Score |
+| ------------------------ | -----: |
+| Exact Match Accuracy     | 20.00% |
+| Specifications Precision | 83.13% |
+| Specifications Recall    | 82.14% |
+| Specifications F1-score  | 82.63% |
+| Product Name Accuracy    | 40.00% |
+| Category Accuracy        | 50.00% |
+| Price Accuracy           | 86.67% |
+
+\</details>
+
+**Key Observations:**
+
+- The model achieved an **82.63% F1-score** for specification extraction.
+- Price extraction achieved the highest field accuracy at **86.67%**.
+- Product name identification remains more challenging, with a field accuracy of **40%**.
+- Exact Match Accuracy was **20%**, reflecting the requirement that all evaluated fields must be correct simultaneously.
+
+### Evaluation Metrics
+
+- **Exact Match Accuracy:** Percentage of samples where all evaluated fields match the ground truth.
+- **Field Accuracy:** Accuracy calculated independently for each extracted field.
+- **Precision:** Proportion of correctly extracted specifications among all predicted specifications.
+- **Recall:** Proportion of actual specifications successfully extracted.
+- **F1-score:** Harmonic mean of Precision and Recall.
+
+The LLM judge performs semantic comparisons, while Python independently calculates TP, FP, FN, Precision, Recall, F1-score, and the other evaluation metrics.
+
 The final evaluation report is saved as `outputs/evaluation_report.json`.
 
+## 🧪 Automated Testing
+
+The project includes automated tests written with **Pytest** to verify the main components and API behavior.
+
+A total of **34 tests passed successfully**.
+
+| Test Module       |  Tests |
+| ----------------- | -----: |
+| Preprocessing     |      7 |
+| Product Models    |      9 |
+| JSON Export       |      6 |
+| Gemini Generation |      6 |
+| FastAPI Endpoints |      6 |
+| **Total**         | **34** |
+
+The tests cover text preprocessing, data validation, JSON serialization, Gemini response handling, and API endpoints.
+
+External Gemini API calls are mocked during testing, so the tests do not require real API requests or API credentials.
+
+Run the complete test suite with:
+
+```bash
+python -m pytest -v
+```
 
 ## 🚀 Getting Started
 
