@@ -1,16 +1,19 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --background: #FFF0E5;
-    --surface: #FFFFFF;
-    --text: #45352F;
-    --muted: #A49790;
-    --border: #EDE5DF;
-    --primary: #D97745;
-    --primary-dark: #B85E32;
-    --primary-light: #FCE3D3;
+    /* Material 3 - Purple */
+    --background: #F7F5FA;
+    --surface: #FFFBFE;
+    --text: #1D1B20;
+    --muted: #79747E;
+    --border: #E7E0EC;
 
-    --success: #239B75;
+    --primary: #6750A4;
+    --primary-dark: #4F378B;
+    --primary-light: #EADDFF;
+
+    --success: #386A20;
 }
 
 * {
@@ -22,8 +25,8 @@
 body {
     font-family: 'Vazirmatn', Tahoma, sans-serif;
     background:
-        radial-gradient(circle at 10% 5%, #FFE0CC 0, transparent 30%),
-        radial-gradient(circle at 90% 90%, #FBE1D2 0, transparent 28%),
+        radial-gradient(circle at 8% 5%, #EEE7FA 0, transparent 30%),
+        radial-gradient(circle at 95% 90%, #F0EAF7 0, transparent 28%),
         var(--background);
     color: var(--text);
     min-height: 100vh;
@@ -39,11 +42,11 @@ body {
 
 .header {
     text-align: center;
-    margin-bottom: 38px;
+    margin-bottom: 25px;
 }
 
 .header h1 {
-    font-size: 27px;
+    font-size: 30px;
     font-weight: 800;
     margin: 17px 0 10px;
     letter-spacing: -0.5px;
@@ -51,7 +54,7 @@ body {
 
 .header p {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
     line-height: 2;
     max-width: 500px;
     margin: 0 auto;
@@ -62,11 +65,11 @@ body {
 .input-section,
 .result-section {
     background: var(--surface);
-    border: 1px solid rgba(230, 229, 241, 0.8);
-    border-radius: 20px;
+    border: 1px solid var(--border);
+    border-radius: 24px;
     padding: 30px;
     margin-bottom: 22px;
-    box-shadow: 0 12px 40px rgba(48, 39, 100, 0.045);
+    box-shadow: 0 4px 16px rgba(29, 27, 32, 0.045);
 }
 
 .section-heading {
@@ -77,14 +80,14 @@ body {
 }
 
 .section-heading h2 {
-    font-size: 17px;
+    font-size: 19px;
     font-weight: 700;
     margin-bottom: 5px;
 }
 
 .section-heading p {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 /* Form */
@@ -95,7 +98,7 @@ body {
 
 label {
     display: block;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
     margin-bottom: 10px;
 }
@@ -110,11 +113,11 @@ label {
 textarea {
     width: 100%;
     border: 1px solid var(--border);
-    border-radius: 11px;
-    background: #fcfcfe;
+    border-radius: 12px;
+    background: #F7F2FA;
     color: var(--text);
     font-family: inherit;
-    font-size: 13px;
+    font-size: 14px;
     outline: none;
     transition: 0.2s ease;
 }
@@ -137,25 +140,25 @@ textarea {
 .api-input-wrapper input:focus,
 textarea:focus {
     border-color: var(--primary);
-    background: #fff;
-    box-shadow: 0 0 0 3px rgba(217, 119, 69, 0.12);
+    background: #FFFBFE;
+    box-shadow: 0 0 0 3px rgba(103, 80, 164, 0.12);
 }
 
 .api-input-wrapper input::placeholder,
 textarea::placeholder {
-    color: #b7b6c5;
+    color: #938F99;
     direction: rtl;
     text-align: right;
 }
 
 .toggle-password {
     border: 1px solid var(--border);
-    background: #f8f7fc;
+    background: #F3EDF7;
     color: var(--primary);
-    border-radius: 10px;
+    border-radius: 12px;
     padding: 0 17px;
     font-family: inherit;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
     cursor: pointer;
     transition: 0.2s;
@@ -168,7 +171,7 @@ textarea::placeholder {
 .helper-text {
     display: block;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     margin-top: 9px;
 }
 
@@ -179,9 +182,9 @@ textarea::placeholder {
     width: 100%;
     min-height: 49px;
     border: none;
-    border-radius: 11px;
+    border-radius: 14px;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
     cursor: pointer;
     display: flex;
@@ -195,13 +198,13 @@ textarea::placeholder {
     background: var(--primary);
     color: white;
     margin-top: 28px;
-    box-shadow: 0 6px 18px rgba(217, 119, 69, 0.22);
+    box-shadow: 0 4px 12px rgba(103, 80, 164, 0.18);
 }
 
 .primary-button:hover {
     background: var(--primary-dark);
     transform: translateY(-1px);
-    box-shadow: 0 8px 18px rgba(117, 102, 220, 0.25);
+    box-shadow: 0 6px 16px rgba(103, 80, 164, 0.22);
 }
 
 .primary-button:disabled {
@@ -212,12 +215,12 @@ textarea::placeholder {
 
 .download-button {
     background: var(--primary-light);
-    color: var(--primary);
+    color: var(--primary-dark);
     margin-top: 22px;
 }
 
 .download-button:hover {
-    background: #e7e2ff;
+    background: #D0BCFF;
 }
 
 /* Status */
@@ -225,14 +228,14 @@ textarea::placeholder {
 .status {
     margin-top: 15px;
     text-align: center;
-    font-size: 12px;
+    font-size: 13px;
     color: var(--muted);
     line-height: 1.8;
     overflow-wrap: anywhere;
 }
 
 .status.error {
-    color: #d65b69;
+    color: #B3261E;
 }
 
 .status.success {
@@ -252,24 +255,30 @@ textarea::placeholder {
 }
 
 .result-card {
-    background: #fafafe;
-    border: 1px solid #f0eff7;
-    border-radius: 13px;
+    background: #F7F2FA;
+    border: 1px solid var(--border);
+    border-radius: 16px;
     padding: 19px;
     min-width: 0;
+    transition: 0.2s ease;
+}
+
+.result-card:hover {
+    border-color: #D0BCFF;
+    box-shadow: 0 3px 12px rgba(103, 80, 164, 0.07);
 }
 
 .result-label {
     display: block;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 500;
     margin-bottom: 12px;
 }
 
 .result-card p,
 .result-card li {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 2;
     overflow-wrap: anywhere;
 }
@@ -298,7 +307,7 @@ textarea::placeholder {
 
 .footer-copy {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
     line-height: 2;
 }
 
@@ -322,7 +331,7 @@ textarea::placeholder {
 
 .footer-links a {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
     text-decoration: none;
     transition: 0.2s;
 }
@@ -363,13 +372,13 @@ textarea::placeholder {
     }
 
     .header h1 {
-        font-size: 21px;
+        font-size: 24px;
     }
 
     .input-section,
     .result-section {
         padding: 21px 17px;
-        border-radius: 16px;
+        border-radius: 20px;
     }
 
     .result-grid {
