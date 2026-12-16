@@ -2,18 +2,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
 
 :root {
-    /* Material 3 - Purple */
-    --background: #F7F5FA;
-    --surface: #FFFBFE;
-    --text: #1D1B20;
-    --muted: #79747E;
-    --border: #E7E0EC;
+    --background: #101113;
+    --surface: #181A1D;
+    --surface-light: #202226;
+    --input: #121417;
 
-    --primary: #6750A4;
-    --primary-dark: #4F378B;
-    --primary-light: #EADDFF;
+    --text: #E8E9ED;
+    --muted: #92969F;
+    --border: #2A2D32;
 
-    --success: #386A20;
+    --primary: #63B995;
+    --primary-hover: #82D0AE;
+    --primary-soft: rgba(99, 185, 149, 0.10);
+
+    --success: #8CBF9B;
+    --danger: #E08080;
 }
 
 * {
@@ -25,13 +28,15 @@
 body {
     font-family: 'Vazirmatn', Tahoma, sans-serif;
     background:
-        radial-gradient(circle at 8% 5%, #EEE7FA 0, transparent 30%),
-        radial-gradient(circle at 95% 90%, #F0EAF7 0, transparent 28%),
+        radial-gradient(ellipse at 10% 5%, rgba(52, 120, 87, 0.16), transparent 40%),
+        radial-gradient(ellipse at 90% 85%, rgba(42, 105, 76, 0.12), transparent 40%),
         var(--background);
     color: var(--text);
     min-height: 100vh;
-    padding: 15px;
+    padding: 24px 15px;
 }
+
+/* Container */
 
 .container {
     max-width: 760px;
@@ -42,65 +47,68 @@ body {
 
 .header {
     text-align: center;
-    margin-bottom: 25px;
+    margin-bottom: 36px;
 }
 
 .header h1 {
-    font-size: 30px;
+    font-size: 29px;
     font-weight: 800;
-    margin: 17px 0 10px;
+    color: #F0F1F4;
+    margin: 18px 0 10px;
     letter-spacing: -0.5px;
 }
 
 .header p {
     color: var(--muted);
-    font-size: 14px;
+    font-size: 13px;
     line-height: 2;
     max-width: 500px;
     margin: 0 auto;
 }
 
-/* Main Cards */
+/* Main Sections */
 
 .input-section,
 .result-section {
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 24px;
-    padding: 30px;
-    margin-bottom: 22px;
-    box-shadow: 0 4px 16px rgba(29, 27, 32, 0.045);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
 .section-heading {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 30px;
+    margin-bottom: 27px;
 }
 
 .section-heading h2 {
-    font-size: 19px;
+    font-size: 18px;
     font-weight: 700;
+    color: var(--text);
     margin-bottom: 5px;
 }
 
 .section-heading p {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
 }
 
 /* Form */
 
 .form-group {
-    margin-bottom: 23px;
+    margin-bottom: 22px;
 }
 
 label {
     display: block;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
-    margin-bottom: 10px;
+    color: #D8DAE0;
+    margin-bottom: 9px;
 }
 
 .api-input-wrapper {
@@ -112,67 +120,74 @@ label {
 .api-input-wrapper input,
 textarea {
     width: 100%;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    background: #F7F2FA;
+    background: var(--input);
     color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
     font-family: inherit;
-    font-size: 14px;
+    font-size: 13px;
     outline: none;
-    transition: 0.2s ease;
+    transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .api-input-wrapper input {
     flex: 1;
     min-width: 0;
-    padding: 13px 15px;
+    padding: 13px 14px;
     direction: ltr;
     text-align: left;
 }
 
 textarea {
     min-height: 145px;
-    padding: 15px;
+    padding: 14px;
     resize: vertical;
     line-height: 2;
+}
+
+.api-input-wrapper input:hover,
+textarea:hover {
+    border-color: #424650;
 }
 
 .api-input-wrapper input:focus,
 textarea:focus {
     border-color: var(--primary);
-    background: #FFFBFE;
-    box-shadow: 0 0 0 3px rgba(103, 80, 164, 0.12);
+    background: #15181C;
+    box-shadow: 0 0 0 3px var(--primary-soft);
 }
 
 .api-input-wrapper input::placeholder,
 textarea::placeholder {
-    color: #938F99;
+    color: #737782;
     direction: rtl;
     text-align: right;
 }
 
 .toggle-password {
     border: 1px solid var(--border);
-    background: #F3EDF7;
+    background: var(--surface-light);
     color: var(--primary);
-    border-radius: 12px;
-    padding: 0 17px;
+    border-radius: 10px;
+    padding: 0 16px;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.2s;
+    transition: 0.2s ease;
 }
 
 .toggle-password:hover {
-    background: var(--primary-light);
+    background: #292D34;
+    border-color: #4B5669;
 }
 
 .helper-text {
     display: block;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 11px;
     margin-top: 9px;
+    line-height: 1.8;
 }
 
 /* Buttons */
@@ -180,62 +195,62 @@ textarea::placeholder {
 .primary-button,
 .download-button {
     width: 100%;
-    min-height: 49px;
-    border: none;
-    border-radius: 14px;
+    min-height: 48px;
+    border-radius: 10px;
     font-family: inherit;
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: 700;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    transition: 0.2s ease;
+    gap: 10px;
+    transition: all 0.2s ease;
 }
 
 .primary-button {
     background: var(--primary);
-    color: white;
-    margin-top: 28px;
-    box-shadow: 0 4px 12px rgba(103, 80, 164, 0.18);
+    color: #101A15;
+    border: 1px solid var(--primary);
+    margin-top: 27px;
 }
 
-.primary-button:hover {
-    background: var(--primary-dark);
+.primary-button:hover:not(:disabled) {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgba(103, 80, 164, 0.22);
 }
 
 .primary-button:disabled {
-    opacity: 0.65;
+    opacity: 0.5;
     cursor: not-allowed;
-    transform: none;
 }
 
 .download-button {
-    background: var(--primary-light);
-    color: var(--primary-dark);
-    margin-top: 22px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border: 1px solid rgba(99, 185, 149, 0.2);
+    margin-top: 20px;
 }
 
 .download-button:hover {
-    background: #D0BCFF;
+    background: rgba(99, 185, 149, 0.16);
+    border-color: rgba(99, 185, 149, 0.4);
 }
 
 /* Status */
 
 .status {
-    margin-top: 15px;
+    margin-top: 14px;
     text-align: center;
-    font-size: 13px;
+    font-size: 12px;
     color: var(--muted);
     line-height: 1.8;
     overflow-wrap: anywhere;
 }
 
 .status.error {
-    color: #B3261E;
+    color: var(--danger);
 }
 
 .status.success {
@@ -245,41 +260,41 @@ textarea::placeholder {
 /* Results */
 
 .result-section {
-    animation: fadeIn 0.35s ease;
+    animation: fadeIn 0.3s ease;
 }
 
 .result-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 13px;
+    gap: 12px;
 }
 
 .result-card {
-    background: #F7F2FA;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 19px;
+    background: var(--surface-light);
+    border: 1px solid #30333A;
+    border-radius: 12px;
+    padding: 18px;
     min-width: 0;
-    transition: 0.2s ease;
+    transition: border-color 0.2s ease;
 }
 
 .result-card:hover {
-    border-color: #D0BCFF;
-    box-shadow: 0 3px 12px rgba(103, 80, 164, 0.07);
+    border-color: #454B56;
 }
 
 .result-label {
     display: block;
-    color: var(--muted);
+    color: var(--primary);
     font-size: 12px;
-    font-weight: 500;
-    margin-bottom: 12px;
+    font-weight: 600;
+    margin-bottom: 11px;
 }
 
 .result-card p,
 .result-card li {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 2;
+    color: #D6D8DE;
     overflow-wrap: anywhere;
 }
 
@@ -295,8 +310,8 @@ textarea::placeholder {
 
 .footer {
     max-width: 760px;
-    margin: 35px auto 0;
-    padding: 22px 16px;
+    margin: 32px auto 0;
+    padding: 20px 14px;
     border-top: 1px solid var(--border);
     display: flex;
     align-items: center;
@@ -307,19 +322,19 @@ textarea::placeholder {
 
 .footer-copy {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
     line-height: 2;
 }
 
 .footer-copy a {
     color: var(--primary);
     text-decoration: none;
-    font-weight: 700;
+    font-weight: 600;
     transition: 0.2s;
 }
 
 .footer-copy a:hover {
-    color: var(--primary-dark);
+    color: var(--primary-hover);
 }
 
 .footer-links {
@@ -331,7 +346,7 @@ textarea::placeholder {
 
 .footer-links a {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 12px;
     text-decoration: none;
     transition: 0.2s;
 }
@@ -351,7 +366,7 @@ textarea::placeholder {
 @keyframes fadeIn {
     from {
         opacity: 0;
-        transform: translateY(8px);
+        transform: translateY(6px);
     }
 
     to {
@@ -364,29 +379,115 @@ textarea::placeholder {
 
 @media (max-width: 600px) {
     body {
-        padding: 30px 14px 20px;
+        padding: 22px 13px 18px;
     }
 
     .header {
-        margin-bottom: 28px;
+        margin-bottom: 25px;
     }
 
     .header h1 {
-        font-size: 24px;
+        font-size: 21px;
+        margin: 13px 0 8px;
+    }
+
+    .header p {
+        font-size: 11px;
+        line-height: 1.9;
     }
 
     .input-section,
     .result-section {
-        padding: 21px 17px;
-        border-radius: 20px;
+        padding: 18px 14px;
+        border-radius: 15px;
+        margin-bottom: 15px;
+    }
+
+    .section-heading {
+        margin-bottom: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 15px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+        line-height: 1.8;
+    }
+
+    .form-group {
+        margin-bottom: 17px;
+    }
+
+    label {
+        font-size: 11px;
+        margin-bottom: 7px;
+    }
+
+    .api-input-wrapper input,
+    textarea {
+        font-size: 11px;
+    }
+
+    .api-input-wrapper input {
+        padding: 10px;
+    }
+
+    textarea {
+        min-height: 115px;
+        padding: 11px;
+        line-height: 1.8;
+    }
+
+    .toggle-password {
+        font-size: 10px;
+        padding: 0 9px;
+    }
+
+    .helper-text {
+        font-size: 9px;
+    }
+
+    .primary-button,
+    .download-button {
+        min-height: 42px;
+        font-size: 11px;
+    }
+
+    .status {
+        font-size: 10px;
     }
 
     .result-grid {
         grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .result-card {
+        padding: 13px;
+    }
+
+    .result-label {
+        font-size: 10px;
+        margin-bottom: 7px;
+    }
+
+    .result-card p,
+    .result-card li {
+        font-size: 11px;
+        line-height: 1.8;
     }
 
     .footer {
         flex-direction: column;
         align-items: center;
+        padding: 16px 10px;
+        gap: 9px;
+    }
+
+    .footer-copy,
+    .footer-links a {
+        font-size: 10px;
     }
 }
