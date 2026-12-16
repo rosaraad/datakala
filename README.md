@@ -18,10 +18,7 @@ Beyond information extraction, the project includes an evaluation pipeline based
 - Identify prices, including numbers written in Persian words.
 - Convert extracted information into structured JSON using Pydantic.
 - Handle incomplete or ambiguous information without guessing.
-- Process multiple reviews using batch processing.
 - Evaluate extraction quality using an LLM-as-a-Judge approach.
-- Calculate evaluation metrics independently using Python.
-- Provide a web interface powered by FastAPI.
 
 ## 🛠️ Built With
 
@@ -76,29 +73,6 @@ The judge evaluates:
 - **Price:** Compares numerical price values.
 - **Specifications:** Matches actual and predicted specifications individually using their indices, accounting for semantic equivalence.
 
-### Evaluation Metrics
-
-After obtaining the judge's evaluation results, all metrics are calculated independently using Python.
-
-**Field Accuracy**
-
-Measures the percentage of correctly extracted values for each individual field, including product name, category, and price.
-
-**Exact Match Accuracy**
-
-Measures the percentage of samples where all evaluated fields and specifications are completely correct.
-
-**Precision**
-
-Measures how many of the predicted specifications are correct.
-
-**Recall**
-
-Measures how many of the actual specifications were successfully extracted.
-
-**F1-score**
-
-Calculates the harmonic mean of Precision and Recall to provide a balanced measure of specification extraction performance.
 
 ### Evaluation Process
 
@@ -120,7 +94,6 @@ Ground Truth + Model Predictions
 
 The final evaluation report is saved as `outputs/evaluation_report.json`.
 
-*Note: Since an LLM is used as the semantic judge, evaluation results may be influenced by the judge model's interpretation.*
 
 ## 🚀 Getting Started
 
