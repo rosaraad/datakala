@@ -126,7 +126,6 @@ Ground Truth + Model Predictions
 
 ### Evaluation Results
 
-\<details> \<summary>\<strong>Model: gemini-3.5-flash-lite | 30 Samples\</strong>\</summary>
 
 | Metric                   |  Score |
 | ------------------------ | -----: |
@@ -137,8 +136,6 @@ Ground Truth + Model Predictions
 | Product Name Accuracy    | 40.00% |
 | Category Accuracy        | 50.00% |
 | Price Accuracy           | 86.67% |
-
-\</details>
 
 **Key Observations:**
 
