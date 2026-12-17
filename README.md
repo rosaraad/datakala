@@ -1,6 +1,6 @@
 # 🔍 Datakala
 
-Product Information Extraction is an AI-powered application designed to transform unstructured Persian customer reviews into structured product data using **Google Gemini**.
+Datakala is an AI-powered application designed to transform unstructured Persian customer reviews into structured product data using **Google Gemini**.
 
 The system identifies key product information, including product names, categories, specifications, and prices, and converts them into structured JSON output.
 
