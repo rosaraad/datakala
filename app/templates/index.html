@@ -15,22 +15,31 @@
     <main class="container">
 
         <header class="header">
-        
-            <div class="header-content">
-                <h1>استخراج هوشمند اطلاعات محصول</h1>
-                <p>
-                    متن توضیحات محصول را وارد کنید و اطلاعات ساختاریافته آن را
-                     دریافت کنید.
-                </p>
+
+            <div class="header-brand">
+
+                <div class="brand-info">
+                    <img src="../static/logo.jpg" alt="DataKala Logo" class="brand-logo">
+
+                    <div class="brand-text">
+                        <h1>DataKala <span>|</span> دیتاکالا</h1>
+                        <p>ابزار هوشمند استخراج اطلاعات محصول</p>
+                    </div>
+                </div>
+
+                <div class="brand-slogan">
+                    <p>متن محصول رو بده، اطلاعاتش رو بگیر!</p>
+                </div>
+
             </div>
+
         </header>
 
         <section class="input-section">
 
             <div class="section-heading">
                 <div>
-                    <h2>اطلاعات ورودی</h2>
-                    <p>اطلاعات موردنیاز را وارد کنید.</p>
+                    <h2>اطلاعات مورد نیاز را وارد کن</h2>
                 </div>
             </div>
 
@@ -41,7 +50,7 @@
                     <button type="button" id="toggleApiKey" class="toggle-password" onclick="toggleApiKeyVisibility()">
                         نمایش
                     </button>
-                    <input type="password" id="apiKey" placeholder="کلید API خود را وارد کنید" autocomplete="off"
+                    <input type="password" id="apiKey" placeholder=" خود را وارد کنید API کلید" autocomplete="off"
                         spellcheck="false">
                 </div>
 
@@ -54,7 +63,7 @@
                 <label for="comment">توضیحات محصول</label>
 
                 <textarea id="comment"
-                    placeholder="مثلاً گوشی سامسونگ Galaxy A55 رو گرفتم، رمش ۸ و حافظه‌اش ۲۵۶ گیگه..."></textarea>
+                    placeholder="مثلاً یه لپ‌تاپ لنوو خریدم که رمش ۱۶ گیگه و یه حافظه SSD یک ترابایتی داره..."></textarea>
 
                 <span class="helper-text">
                     توضیحات محصول را به زبان طبیعی وارد کنید.
