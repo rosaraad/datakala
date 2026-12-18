@@ -10,7 +10,15 @@ Beyond information extraction, the project includes an evaluation pipeline based
 
 [Product Information Extraction](https://product-information-extraction.onrender.com/)
 
-## ✨ Key Features
+## 📸 Preview
+
+![Datakala Preview](./assets/desktop-preview.png)
+
+## 🎥 Demo
+
+![Datakala Demo](./assets/demo.gif)
+
+## ✨ Features
 
 - Extract structured information from Persian customer reviews.
 - Identify complete product names using brand and model information.
@@ -45,6 +53,9 @@ product-information-extraction/
 │   │   └── preprocessing.py
 │   ├── static/
 │   └── templates/
+├── assets/
+│   └── demo.gif
+│   └── desktop-preview.png
 ├── data/
 │   └── product_comments.json
 ├── notebooks/
